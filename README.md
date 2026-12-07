@@ -89,4 +89,4 @@ This repository appears to be a demo or learning project for Android development
 
 ## License
 
-No explicit license file was found in the repository, so the project is currently unlicensed unless otherwise specified by the repository owner.
+The original application code is distributed under the [MIT License](LICENSE). See [Licensing](LICENSING.md) for scope and third-party materials.
